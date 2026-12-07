@@ -28,13 +28,10 @@ Execute the program using runserver command.
 ## PROGRAM
 
 slot.html
-[
+
 <!DOCTYPE html>
 <html> 
-<head>
-    <title>Timetable</title>
-</head>            
-<title>Google <div class="Timetable"></div></title>
+    
     <body> 
       <h3 align="center">  SLOT TIME TABLE - DHARSHAN.V [26018159] </h3>
         <table align="center" border="5" cellpadding="6" cellspacing="2" bgcolor="cyan">
@@ -132,7 +129,7 @@ slot.html
          </table>   
     </body>
 </html>
-]
+
 
 ## OUTPUT
 ![alt text](<EXP 4 OP.png>)
